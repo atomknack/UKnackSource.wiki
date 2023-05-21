@@ -31,6 +31,14 @@ This is the simplest attribute - all it does is disable editing in the editor fo
 
 ### ValidReferenceAttribute
 Is the most complex attribute in this library at the moment. Checks that field is not null. If applicable, and no additional picker types provided custom picker for current field type added. 
+
 [Valid Reference] - is a default application of the attribute.
+
 [Valid Reference (string name of the static method)] - in this form static method of current field owner object used to validate the field value.
+
 [Valid Reference (type of static method's owner, string name of the static method)] - in this form static method of provided type used to validate the field value.
+
+Additionally to these forms, any reasonable number of types can be added after these forms, which will be used to add custom pickers if provided type is applicable.
+A form of [ValidReference (typeof (ITest))] adds custom picker for ITest interface that is applied as filter finding objects of field type.
+Attribute able to differentiate what is the type of validate method and what is typed for the picker, because the string name of the static validation method is acting as a separator.
+As a requirement for static method - is that it should be able to take at least field type. For more complex applications of validate attribute, see provided with package examples.
