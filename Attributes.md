@@ -25,3 +25,12 @@ Left click on picker button always opens first type of picker options.
 Right click access them all and open the pop-up picker menu.
 
 5) Although the appearance of the button may change slightly depending on the status of the attribute, the yellow line will always show up if there are multiple types of selectors.
+
+### DisableEditingInPlaymodeAttribute
+This is the simplest attribute - all it does is disable editing in the editor for the applied field when Playmode is started. It was tested and should work with all other attributes from this library, including most standard attributes and field types.
+
+### ValidReferenceAttribute
+Is the most complex attribute in this library at the moment. Checks that field is not null. If applicable, and no additional picker types provided custom picker for current field type added. 
+[Valid Reference] - is a default application of the attribute.
+[Valid Reference (string name of the static method)] - in this form static method of current field owner object used to validate the field value.
+[Valid Reference (type of static method's owner, string name of the static method)] - in this form static method of provided type used to validate the field value.
