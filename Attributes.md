@@ -42,3 +42,13 @@ Additionally to these forms, any reasonable number of types can be added after t
 A form of [ValidReference (typeof (ITest))] adds custom picker for ITest interface that is applied as filter finding objects of field type.
 Attribute able to differentiate what is the type of validate method and what is typed for the picker, because the string name of the static validation method is acting as a separator.
 As a requirement for static method - is that it should be able to take at least field type. For more complex applications of validate attribute, see provided with package examples.
+
+### ProvidedComponentAttribute
+Provided component is contract type of attributes that serve similar cause as Unity RequireComponentAttribute, but unlike the one in Unity it does not actually specify how object should be provided.
+If field reference is Null, then it shows color filled cover in place of field and custom picker button. RequireComponentAttribute class has static methods that can actually help to get provided field.
+Provide method of attribute will be taken not null value from field, then it will get it by GetComponentInParent method - first searched gameobject, then its parents up the game object chain.
+
+If the field is Null and no Components found up the chain, then the color of field will be changed to red, and a tooltip will contain an error message.
+
+### MarkNullAsColorAttribute
+Will just add a custom picker if applicable, and draw background of field with color for Null. It can be used as blank for user attributes.
