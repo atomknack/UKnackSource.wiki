@@ -8,16 +8,16 @@ The `DisableEditingInPlaymodeAttribute` can be applied to any attribute but only
 
 ## Custom Picker for attributes
 Custom Picker button can appear for: `ValidPropertyAttribute`, `ProvidedPropertyAttribute`, and `MarkNullAsColorAttribute`.
-
-1) If there are suitable picker types then there won't be picker button shown. 
+![Picker button appearances](https://raw.githubusercontent.com/wiki/atomknack/UKnackSource/Attributes/PickerButtons2Scaled400.png)
+1. If there are suitable picker types then there won't be picker button shown. 
 For example, this can happen if attribute used on Unity Engine. Object property without any subtypes or filters
 
-2) If there is only one picker type available for a property, then in the leftmost part of property will be shown grey button.
+2. If there is only one picker type available for a property, then in the leftmost part of property will be shown grey button.
 
-3) Because button is usually partially transparent it can appear with slightly different color depending of attribute state.
+3. Because button is usually partially transparent it can appear with slightly different color depending of attribute state.
 
-4) If there are multiply picker types available, then in the bottom part of the picker button small yellow line will appear.
+4. If there are multiply picker types available, then in the bottom part of the picker button small yellow line will appear.
 Left click on picker button always opens first type of picker options. 
 Right click access them all and open the pop-up picker menu.
 
-5) Even that appearance of the button can slightly change yellow line will be shown anyway if there are multiple picker types.
+5. Even that appearance of the button can slightly change yellow line will be shown anyway if there are multiple picker types.
