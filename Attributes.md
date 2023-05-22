@@ -12,7 +12,7 @@ The `DisableEditingInPlaymodeAttribute` can be applied to any attribute but only
 
 Custom Picker button can appear for: `ValidReferenceAttribute`, `ProvidedComponentAttribute`, and `MarkNullAsColorAttribute`.
 
-[![Picker button appearances](/atomknack/UKnackSource/wiki/Attributes/PickerButtons2Scaled200.png)](/atomknack/UKnackSource/wiki/Attributes/PickerButtons2Scaled400.png)
+[![Picker button appearances](Attributes/PickerButtons2Scaled200.png)](Attributes/PickerButtons2Scaled400.png)
 
 1. If there is no suitable selector type or for attribute specific reasons the selector button will not be displayed. If so, the field will just have a monotonous background color.
 
