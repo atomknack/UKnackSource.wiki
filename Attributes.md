@@ -1,4 +1,4 @@
-[![Attributes diagram](/atomknack/UKnackSource/wiki/Attributes/AttributesDiagram.png)](/atomknack/UKnackSource/wiki/Attributes/AttributesDiagram.png)
+[![Attributes diagram](/Attributes/AttributesDiagram.png)](/Attributes/AttributesDiagram.png)
 
 # Attributes:
 
