@@ -1,3 +1,6 @@
+[Picker example for interface](ImagesAttributes/PickerForValidReferenceIDummy.png)
+
+
 ## Custom Picker for attributes
 
 Custom Picker button can appear for: `ValidReferenceAttribute`, `ProvidedComponentAttribute`, and `MarkNullAsColorAttribute`.
