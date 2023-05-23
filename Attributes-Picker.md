@@ -1,6 +1,6 @@
 ![Picker example for interface](ImagesAttributes/PickerForValidReferenceIDummy.png)
 
-Main reason of making custom picker is need to distinctly select objects with interfaces:
+The main reason of making custom picker is a need to distinctly select objects with interfaces:
 
 ![Pickers side by side for interface](ImagesAttributes/PickerSideBySideIDummy.png)
 
