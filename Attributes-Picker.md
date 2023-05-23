@@ -1,4 +1,4 @@
-![Picker example for interface](ImagesAttributes/PickerForValidReferenceIDummy.png)
+![Picker example for interface](ImagesAttributes/PickerForValidReferenceIDummy1.png)
 
 The main reason of making custom picker is a need to distinctly select objects with interfaces:
 
