@@ -5,7 +5,7 @@ Welcome to the UKnack wiki!
 UPM package available at:
 [https://github.com/atomknack/UKnackBasis.git#upm](https://github.com/atomknack/UKnackBasis.git#upm)
 
-Require Unity version **2022.2** - even if package can be installed on lower versions, it most likely will give a lot of errors and custom picker won't work!
+Require at least Unity version **2022.2** - even if package can be installed on lower versions, it most likely will give a lot of errors and custom picker won't work!
 
 
 Documentation about specific aspects of UKnack available under [Attribution-NonCommercial-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-nc-sa/4.0/):
