@@ -8,7 +8,7 @@ The `DisableEditingInPlaymodeAttribute` can be applied to any attribute but only
 
 `ValidReferenceAttribute`, `ProvidedComponentAttribute`, and `MarkNullAsColorAttribute` each have their own drawer with a common parent class called OneOfMarksAttributeDrawer. This means they share certain characteristics. Each has a restriction that only one of them or an attribute that inherits from them can be used in a property. These attributes can only be applied to objects that have `UnityEngine.Object` as their parent. <details><summary>However, if applied to the broad UnityEngine.Object type without any narrowing, the custom picker will not be shown.</summary> There are two reasons for this: firstly, the standard picker is already optimized for pure `UnityEngine.Objects`, and secondly, because of the abundance of objects in the editor, the UI toolkit List struggles to display them all.</details>
 
-#### [Info about picker](Attributes-Picker.md)
+### [Info about picker](Attributes-Picker.md)
 
 ### DisableEditingInPlaymodeAttribute
 This is the simplest attribute - all it does is disable editing in the editor for the applied field when Playmode is started. It was tested and should work with all other attributes from this library, including most standard attributes and field types.
