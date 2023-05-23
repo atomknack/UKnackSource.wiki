@@ -6,4 +6,4 @@ Documentation about specific aspects of UKnack available under [Attribution-NonC
 
 **[Attributes](https://github.com/atomknack/UKnackSource/wiki/Attributes)**
 
-**[Attributes](https://github.com/atomknack/UKnackSource/wiki/Attributes-Picker)**
+**[Attributes-Picker](https://github.com/atomknack/UKnackSource/wiki/Attributes-Picker)**
