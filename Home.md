@@ -1,6 +1,6 @@
 Welcome to the UKnack wiki!
 
-<details><summary>Do backup before using new package</summary>Always do backup using new package, updating package, etc. Not just this - any package it will save you nerve cells :)</details>
+<details><summary>Do backup before using new package</summary>Always do backup before using new package, updating package, etc. Not just this - any package. The backup will save your nerve cells and if you will not need it - even better :)</details>
 
 Install examples in the new empty project, if added examples and then deleted, restart project before adding them again - or Unity can lose script references.
 
