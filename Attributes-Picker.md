@@ -1,4 +1,4 @@
-[!Picker example for interface](ImagesAttributes/PickerForValidReferenceIDummy.png)
+![Picker example for interface](ImagesAttributes/PickerForValidReferenceIDummy.png)
 
 
 ## Custom Picker for attributes
