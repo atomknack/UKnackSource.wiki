@@ -1,5 +1,9 @@
 Welcome to the UKnack wiki!
 
+<details><summary>Do backup before using new package</summary>Always do backup using new package, updating package, etc. Not just this - any package it will save you nerve cells :)</details>
+
+Install examples in the new empty project, if added examples and then deleted, restart project before adding them again - or Unity can lose script references.
+
 [UKnackBasis](https://github.com/atomknack/UKnackBasis) available under [MIT license](https://github.com/atomknack/UKnackBasis/blob/main/LICENSE).
 
 UPM package available at:
@@ -7,7 +11,6 @@ UPM package available at:
 
 Require at least Unity version **2022.2** - even if package can be installed on lower versions, it most likely will give a lot of errors and custom picker won't work!
 Require and was tested with Input System version 1.5.1.
-
 
 Documentation about specific aspects of UKnack available under [Attribution-NonCommercial-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-nc-sa/4.0/):
 
