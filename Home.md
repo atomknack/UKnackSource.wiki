@@ -6,8 +6,7 @@ Welcome to the UKnack wiki!
 
 Install examples in the new empty project, if added examples and then deleted, restart project before adding them again - or Unity can lose script references.
 
-UPM package available at:
-[https://github.com/atomknack/UKnackBasis.git#upm](https://github.com/atomknack/UKnackBasis.git#upm)
+Compilled UKnackBasis UPM package available at: [https://github.com/atomknack/UKnackBasis.git#upm](https://github.com/atomknack/UKnackBasis.git#upm) under MIT license
 
 Require at least Unity version **2022.2** - even if package can be installed on lower versions, it most likely will give a lot of errors and custom picker won't work!
 Require and was tested with Input System version 1.5.1.
