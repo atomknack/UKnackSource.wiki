@@ -6,8 +6,6 @@ Welcome to the UKnack wiki!
 
 Install examples in the new empty project, if added examples and then deleted, restart project before adding them again - or Unity can lose script references.
 
-[UKnackBasis](https://github.com/atomknack/UKnackBasis) available under [MIT license](https://github.com/atomknack/UKnackBasis/blob/main/LICENSE).
-
 UPM package available at:
 [https://github.com/atomknack/UKnackBasis.git#upm](https://github.com/atomknack/UKnackBasis.git#upm)
 
